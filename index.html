@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>SuperBugs · SuperBugs</title>
+<style>
+@font-face{font-family:Nunito;font-weight:400;src:url(fonts/nunito-latin-400-normal.woff2)}
+@font-face{font-family:Nunito;font-weight:800;src:url(fonts/nunito-latin-800-normal.woff2)}
+@font-face{font-family:Nunito;font-weight:900;src:url(fonts/nunito-latin-900-normal.woff2)}
+@font-face{font-family:Luckiest;src:url(fonts/luckiest-guy-latin-400-normal.woff2)}
+:root{--ink:#1d1d2b;--muted:#5b5b6b;--paper:#fffaf1;--line:#ebe3d3}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;font-size:17px}
+a{color:#1c63b8}
+header{background:#1d1d2b;color:#fff;padding:10px 18px;display:flex;align-items:center;gap:12px}
+header a{color:#fff;text-decoration:none;font-family:Luckiest,Nunito,sans-serif;font-size:24px;letter-spacing:1px}
+header span{font-size:13px;opacity:.75}
+main{max-width:760px;margin:0 auto;padding:18px 18px 40px}
+.hero{display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap}
+.hero img{width:240px;max-width:62vw;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.hero .meta{flex:1;min-width:240px}
+h1{font-weight:900;font-size:30px;line-height:1.1;margin:4px 0 6px}
+.sub{color:var(--muted);font-weight:800;margin:0 0 12px}
+.front{font-size:19px;font-weight:800;border-left:6px solid var(--c,#999);padding:4px 0 4px 12px;margin:14px 0}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;font-size:15px;margin:10px 0}
+.facts dt{font-weight:900;color:var(--muted);text-transform:uppercase;font-size:12px;letter-spacing:.4px;padding-top:3px}
+.facts dd{margin:0}
+.chip{display:inline-block;color:#fff;font-weight:900;font-size:13px;border-radius:5px;padding:1px 7px;margin:0 3px 3px 0}
+.ph{display:inline-block;width:24px;height:24px;border-radius:50%;background:#6d4bd1;color:#fff;font-weight:900;text-align:center;line-height:24px;font-size:14px;margin-right:3px}
+h2{font-weight:900;font-size:22px;margin:28px 0 8px}
+.qr{font-size:17px}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin:10px 0 24px}
+.list a{text-decoration:none;color:var(--ink);font-weight:800;font-size:14px;text-align:center}
+.list img{width:100%;border-radius:8px;box-shadow:0 3px 10px rgba(0,0,0,.15);display:block;margin-bottom:5px}
+.links a{display:inline-block;margin:0 14px 8px 0;font-weight:800}
+footer{border-top:1px solid var(--line);padding:18px;text-align:center;font-size:13px;color:var(--muted)}
+footer .logos{display:flex;gap:22px;justify-content:center;align-items:center;flex-wrap:wrap;margin:10px 0}
+footer .logos img{height:34px}
+ul.rules li{margin-bottom:6px}
+</style></head><body>
+<header><a href="index.html">SuperBugs</a><span>jogo de cartas sobre resistência antimicrobiana</span></header>
+<main><div class="hero"><img src="img/back_logo.svg" alt="SuperBugs" style="width:150px;box-shadow:none">
+<div class="meta"><h1>SuperBugs</h1><p class="front" style="--c:#1d1d2b">Um jogo de cartas para entender a resistência antimicrobiana: bactérias, antibióticos, plasmídeos e fagos.</p>
+<p class="links"><a href="regras/index.html">Regras do jogo</a><a href="SUPERBUGS_imprima_e_jogue_A4.pdf">Imprima e jogue (PDF)</a></p></div></div>
+<h2>Bactérias — deque verde</h2><div class="list"><a href="b/campylobacter/index.html"><img src="img/cartas/b-campylobacter.jpg" alt="" loading="lazy"><i>Campylobacter jejuni</i></a><a href="b/c-botulinum/index.html"><img src="img/cartas/b-c-botulinum.jpg" alt="" loading="lazy"><i>Clostridium botulinum</i></a><a href="b/e-faecium/index.html"><img src="img/cartas/b-e-faecium.jpg" alt="" loading="lazy"><i>Enterococcus faecium</i></a><a href="b/h-pylori/index.html"><img src="img/cartas/b-h-pylori.jpg" alt="" loading="lazy"><i>Helicobacter pylori</i></a><a href="b/mrsa/index.html"><img src="img/cartas/b-mrsa.jpg" alt="" loading="lazy">MRSA</a><a href="b/m-tuberculosis/index.html"><img src="img/cartas/b-m-tuberculosis.jpg" alt="" loading="lazy"><i>Mycobacterium tuberculosis</i></a><a href="b/pseudomonas/index.html"><img src="img/cartas/b-pseudomonas.jpg" alt="" loading="lazy"><i>Pseudomonas aeruginosa</i></a><a href="b/salmonella-typhimurium/index.html"><img src="img/cartas/b-salmonella-typhimurium.jpg" alt="" loading="lazy"><i>Salmonella</i> Typhimurium</a><a href="b/shigella/index.html"><img src="img/cartas/b-shigella.jpg" alt="" loading="lazy"><i>Shigella flexneri</i></a><a href="b/vibrio/index.html"><img src="img/cartas/b-vibrio.jpg" alt="" loading="lazy"><i>Vibrio cholerae</i></a></div>
+<h2>Bactérias — deque vermelho</h2><div class="list"><a href="b/acinetobacter/index.html"><img src="img/cartas/b-acinetobacter.jpg" alt="" loading="lazy"><i>Acinetobacter baumannii</i></a><a href="b/c-tetani/index.html"><img src="img/cartas/b-c-tetani.jpg" alt="" loading="lazy"><i>Clostridium tetani</i></a><a href="b/e-coli/index.html"><img src="img/cartas/b-e-coli.jpg" alt="" loading="lazy"><i>Escherichia coli</i></a><a href="b/klebsiella/index.html"><img src="img/cartas/b-klebsiella.jpg" alt="" loading="lazy"><i>Klebsiella pneumoniae</i></a><a href="b/listeria/index.html"><img src="img/cartas/b-listeria.jpg" alt="" loading="lazy"><i>Listeria monocytogenes</i></a><a href="b/n-gonorrhoeae/index.html"><img src="img/cartas/b-n-gonorrhoeae.jpg" alt="" loading="lazy"><i>Neisseria gonorrhoeae</i></a><a href="b/salmonella-typhi/index.html"><img src="img/cartas/b-salmonella-typhi.jpg" alt="" loading="lazy"><i>Salmonella</i> Typhi</a><a href="b/s-aureus/index.html"><img src="img/cartas/b-s-aureus.jpg" alt="" loading="lazy"><i>Staphylococcus aureus</i></a><a href="b/s-pneumoniae/index.html"><img src="img/cartas/b-s-pneumoniae.jpg" alt="" loading="lazy"><i>Streptococcus pneumoniae</i></a><a href="b/treponema/index.html"><img src="img/cartas/b-treponema.jpg" alt="" loading="lazy"><i>Treponema pallidum</i></a></div>
+<h2>Antibióticos</h2><div class="list"><a href="a/ampicilina/index.html"><img src="img/cartas/a-ampicilina.jpg" alt="" loading="lazy">Ampicilina</a><a href="a/penicilina-g/index.html"><img src="img/cartas/a-penicilina-g.jpg" alt="" loading="lazy">Penicilina G</a><a href="a/clindamicina/index.html"><img src="img/cartas/a-clindamicina.jpg" alt="" loading="lazy">Clindamicina</a><a href="a/gentamicina/index.html"><img src="img/cartas/a-gentamicina.jpg" alt="" loading="lazy">Gentamicina</a><a href="a/ciprofloxacina/index.html"><img src="img/cartas/a-ciprofloxacina.jpg" alt="" loading="lazy">Ciprofloxacina</a><a href="a/eritromicina/index.html"><img src="img/cartas/a-eritromicina.jpg" alt="" loading="lazy">Eritromicina</a><a href="a/ertapenem/index.html"><img src="img/cartas/a-ertapenem.jpg" alt="" loading="lazy">Ertapenem</a><a href="a/estreptomicina/index.html"><img src="img/cartas/a-estreptomicina.jpg" alt="" loading="lazy">Estreptomicina</a><a href="a/vancomicina/index.html"><img src="img/cartas/a-vancomicina.jpg" alt="" loading="lazy">Vancomicina</a><a href="a/linezolida/index.html"><img src="img/cartas/a-linezolida.jpg" alt="" loading="lazy">Linezolida</a><a href="a/cefiderocol/index.html"><img src="img/cartas/a-cefiderocol.jpg" alt="" loading="lazy">Cefiderocol</a></div>
+<h2>Fagos</h2><div class="list"><a href="f/fago-a/index.html"><img src="img/cartas/f-fago-a.jpg" alt="" loading="lazy">Fago A</a><a href="f/fago-b/index.html"><img src="img/cartas/f-fago-b.jpg" alt="" loading="lazy">Fago B</a><a href="f/fago-c/index.html"><img src="img/cartas/f-fago-c.jpg" alt="" loading="lazy">Fago C</a><a href="f/coquetel-de-fagos/index.html"><img src="img/cartas/f-coquetel-de-fagos.jpg" alt="" loading="lazy">Coquetel de fagos</a></div>
+<h2>Plasmídeos</h2><div class="list"><a href="p/resistencia/index.html"><img src="img/cartas/p-resistencia-2.jpg" alt="" loading="lazy">Plasmídeo de resistência</a><a href="p/virulencia/index.html"><img src="img/cartas/p-virulencia-2.jpg" alt="" loading="lazy">Plasmídeo de virulência</a><a href="p/superplasmideo/index.html"><img src="img/cartas/p-superplasmideo.jpg" alt="" loading="lazy">Superplasmídeo</a></div></main>
+<footer><div class="logos"><img src="img/logo_ipsp_trim.png" alt="Institut Pasteur de São Paulo"><img src="img/logo_fapesp.svg" alt="FAPESP">
+<img src="img/logo_usp_trim.png" alt="USP"><img src="img/logo_socialab_trim.png" alt="SociaLab"></div>
+Grupo MICRONATIB · Institut Pasteur de São Paulo · Apoio FAPESP, processo nº 2025/08144-9<br>
+Conteúdo educativo; não substitui orientação médica.</footer></body></html>

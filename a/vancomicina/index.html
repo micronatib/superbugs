@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Vancomicina · SuperBugs</title>
+<style>
+@font-face{font-family:Nunito;font-weight:400;src:url(../../fonts/nunito-latin-400-normal.woff2)}
+@font-face{font-family:Nunito;font-weight:800;src:url(../../fonts/nunito-latin-800-normal.woff2)}
+@font-face{font-family:Nunito;font-weight:900;src:url(../../fonts/nunito-latin-900-normal.woff2)}
+@font-face{font-family:Luckiest;src:url(../../fonts/luckiest-guy-latin-400-normal.woff2)}
+:root{--ink:#1d1d2b;--muted:#5b5b6b;--paper:#fffaf1;--line:#ebe3d3}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;font-size:17px}
+a{color:#1c63b8}
+header{background:#1d1d2b;color:#fff;padding:10px 18px;display:flex;align-items:center;gap:12px}
+header a{color:#fff;text-decoration:none;font-family:Luckiest,Nunito,sans-serif;font-size:24px;letter-spacing:1px}
+header span{font-size:13px;opacity:.75}
+main{max-width:760px;margin:0 auto;padding:18px 18px 40px}
+.hero{display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap}
+.hero img{width:240px;max-width:62vw;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.hero .meta{flex:1;min-width:240px}
+h1{font-weight:900;font-size:30px;line-height:1.1;margin:4px 0 6px}
+.sub{color:var(--muted);font-weight:800;margin:0 0 12px}
+.front{font-size:19px;font-weight:800;border-left:6px solid var(--c,#999);padding:4px 0 4px 12px;margin:14px 0}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;font-size:15px;margin:10px 0}
+.facts dt{font-weight:900;color:var(--muted);text-transform:uppercase;font-size:12px;letter-spacing:.4px;padding-top:3px}
+.facts dd{margin:0}
+.chip{display:inline-block;color:#fff;font-weight:900;font-size:13px;border-radius:5px;padding:1px 7px;margin:0 3px 3px 0}
+.ph{display:inline-block;width:24px;height:24px;border-radius:50%;background:#6d4bd1;color:#fff;font-weight:900;text-align:center;line-height:24px;font-size:14px;margin-right:3px}
+h2{font-weight:900;font-size:22px;margin:28px 0 8px}
+.qr{font-size:17px}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin:10px 0 24px}
+.list a{text-decoration:none;color:var(--ink);font-weight:800;font-size:14px;text-align:center}
+.list img{width:100%;border-radius:8px;box-shadow:0 3px 10px rgba(0,0,0,.15);display:block;margin-bottom:5px}
+.links a{display:inline-block;margin:0 14px 8px 0;font-weight:800}
+footer{border-top:1px solid var(--line);padding:18px;text-align:center;font-size:13px;color:var(--muted)}
+footer .logos{display:flex;gap:22px;justify-content:center;align-items:center;flex-wrap:wrap;margin:10px 0}
+footer .logos img{height:34px}
+ul.rules li{margin-bottom:6px}
+</style></head><body>
+<header><a href="../../index.html">SuperBugs</a><span>jogo de cartas sobre resistência antimicrobiana</span></header>
+<main><div class="hero"><img src="../../img/cartas/a-vancomicina.jpg" alt="Carta Vancomicina">
+<div class="meta" style="--c:#e09100"><h1>Vancomicina</h1><p class="sub">Glicopeptídeo · ataca a parede · grupo Vigilância da OMS</p>
+<p class="front">Glicopeptídeo: usado contra MRSA e outras Gram-positivas.</p>
+<dl class="facts"><dt>Sigla</dt><dd><span class="chip" style="background:#e09100">VAN</span></dd>
+<dt>No jogo</dt><dd>tira 6 pontos da bactéria do oponente, se ela tiver VAN</dd></dl></div></div>
+<h2>Saiba mais</h2><p class="qr">Liga-se aos &quot;tijolos&quot; da parede celular e impede que sejam encaixados. É uma molécula grande, que não atravessa a membrana externa das Gram-negativas; por isso só funciona contra Gram-positivas. Na veia, é um dos principais tratamentos para MRSA; por via oral, trata a diarreia por <i>C. difficile</i>. Enterococos que aprenderam a trocar esses &quot;tijolos&quot; ficaram resistentes: são os VRE.</p>
+<h2>Funciona contra estas cartas</h2><div class="list"><a href="../../b/mrsa/index.html"><img src="../../img/cartas/b-mrsa.jpg" alt="">MRSA</a><a href="../../b/s-aureus/index.html"><img src="../../img/cartas/b-s-aureus.jpg" alt=""><i>Staphylococcus aureus</i></a><a href="../../b/s-pneumoniae/index.html"><img src="../../img/cartas/b-s-pneumoniae.jpg" alt=""><i>Streptococcus pneumoniae</i></a></div>
+<p class="links"><a href="../../index.html">← Todas as cartas</a><a href="../../regras/index.html">Regras do jogo</a></p></main>
+<footer><div class="logos"><img src="../../img/logo_ipsp_trim.png" alt="Institut Pasteur de São Paulo"><img src="../../img/logo_fapesp.svg" alt="FAPESP">
+<img src="../../img/logo_usp_trim.png" alt="USP"><img src="../../img/logo_socialab_trim.png" alt="SociaLab"></div>
+Grupo MICRONATIB · Institut Pasteur de São Paulo · Apoio FAPESP, processo nº 2025/08144-9<br>
+Conteúdo educativo; não substitui orientação médica.</footer></body></html>
